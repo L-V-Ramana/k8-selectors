@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: taint-tolerations
+spec:
+  containers:
+  - name: nginx
+    image: nginx
+  tolerations:
+  - key: "disktype"
+    operator: "Equal"
+    effect: "ssd"  
